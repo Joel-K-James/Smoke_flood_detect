@@ -1,0 +1,13 @@
+
+path: Floods-by-agroudy-2
+
+train: train/images
+val: train/images
+test: train/images
+
+nc: 3
+
+names:
+  0: Floods
+  1: water_logging
+  2: water_logging

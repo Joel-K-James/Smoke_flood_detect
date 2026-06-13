@@ -1,0 +1,12 @@
+names:
+- fire-smoke
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: fire-smoke-yolo
+  url: https://universe.roboflow.com/fire-and-smoke-dpzyd/fire-smoke-yolo/dataset/4
+  version: 4
+  workspace: fire-and-smoke-dpzyd
+test: ../test/images
+train: ../train/images
+val: ../valid/images
