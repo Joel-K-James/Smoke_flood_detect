@@ -70,10 +70,10 @@ models/flood.pt
 ## Screenshots
 
 ### Smoke Detection
-![Smoke Detection](screenshots/smoke_detection.png)
+![Smoke Detection](screenshots/smoke_detect.png)
 
 ### Flood Detection
-![Flood Detection](screenshots/flood_detection.png)
+![Flood Detection](screenshots/flood_detect.png)
 
 ### Dashboard
 ![Dashboard](screenshots/dashboard.png)
