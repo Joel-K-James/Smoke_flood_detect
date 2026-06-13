@@ -67,6 +67,19 @@ After training, the best weights are saved as:
 models/smoke.pt
 models/flood.pt
 ```
+## Screenshots
+
+### Smoke Detection
+![Smoke Detection](screenshots/smoke_detection.png)
+
+### Flood Detection
+![Flood Detection](screenshots/flood_detection.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+## Results
+
+The trained smoke and flood detection models were successfully integrated into a Streamlit dashboard. The system supports uploaded video processing and webcam-based inference while providing real-time hazard alerts and detection logs.
 
 ## Notes
 
